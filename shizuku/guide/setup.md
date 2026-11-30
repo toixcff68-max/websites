@@ -1,5 +1,7 @@
 # User manual
-
+#start 
+#redmi
+#ffsikintull ff
 [[toc]]
 
 ## Start Shizuku
